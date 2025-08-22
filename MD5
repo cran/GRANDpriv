@@ -1,0 +1,10 @@
+5cabe7401c400725f33dd3225edb8512 *DESCRIPTION
+8dd5a56db578ae8d26dbfd08ae1a112e *NAMESPACE
+8312350d0476c0397f69bed7f7c3764b *R/DIP.R
+3518fbef3e86343f4d85ce1d24decde2 *R/GRAND.R
+7ea0b77ff1deb25fc61f2d76b5d19021 *README.md
+2c3c5813bdb21f1048a7272bd8da5c1e *build/partial.rdb
+4ccaedb00be803efbc79cede0363be5b *man/GRAND.evaluate.Rd
+9ca09c04069ff67383a9465e910c82ed *man/GRAND.privatize.Rd
+b4d15a87ff16fc40e3d274a988a28dde *man/GRANDpriv-package.Rd
+6d7fc56dc367aa65f8db7a62d5b91be6 *man/LSM.Gen.Rd
